@@ -58,6 +58,6 @@ if __name__ == "__main__":
     inorder(root)
     print()
 
-    print("Postorder traversal: ", end="")
+    print("\nPostorder traversal: ", end="")
     postorder(root)
     print()
